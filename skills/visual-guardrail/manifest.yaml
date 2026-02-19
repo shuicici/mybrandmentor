@@ -1,0 +1,21 @@
+skill: visual-guardrail
+description: The Mentor's eyes. Audits images, UI, and layouts for alignment with the brand's Visual DNA.
+
+# Files loaded every time this skill runs
+always_load:
+  - frameworks/workflow-orchestration.md
+  - frameworks/visual-dna-patterns.md
+  - skills/visual-guardrail/visual-guardrail-skill.md
+
+# Context files
+context:
+  core:
+    - context/core/identity.md
+    - context/core/voice.md
+  extended:
+    - context/visual/visual-identity.md
+    - context/visual/visual-dna.md
+
+# Reference files
+references:
+  - frameworks/ux-heuristics.md

@@ -1,0 +1,19 @@
+skill: narrative-extension
+description: Ensures story continuity and suggests the next move in the brand narrative.
+
+# Files loaded every time this skill runs
+always_load:
+  - frameworks/workflow-orchestration.md
+  - frameworks/narrative-archs.md
+  - skills/narrative-extension/narrative-extension-skill.md
+
+# Context files
+context:
+  core:
+    - context/core/identity.md
+    - context/core/voice.md
+
+# Reference files
+references:
+  - frameworks/strategy.md
+  - frameworks/stakeholder-communication.md

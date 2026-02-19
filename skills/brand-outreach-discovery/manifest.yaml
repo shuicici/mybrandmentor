@@ -1,0 +1,23 @@
+skill: brand-outreach-discovery
+description: Identifies outreach opportunities and guides engagement in global conversations.
+
+# Files loaded every time this skill runs
+always_load:
+  - frameworks/workflow-orchestration.md
+  - frameworks/outreach-engagement-rules.md
+  - frameworks/drift-detection.md
+  - skills/brand-outreach-discovery/brand-outreach-discovery-skill.md
+
+# Context files
+context:
+  core:
+    - context/core/identity.md
+    - context/core/voice.md
+  extended:
+    - context/extended/icp.md
+    - context/extended/competitive.md
+
+# Reference files
+references:
+  - frameworks/content-heartbeat.md
+  - skills/brand-stewardship/guardrail-skill.md

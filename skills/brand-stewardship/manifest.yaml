@@ -1,0 +1,21 @@
+skill: brand-stewardship-guardrail
+description: Core voice protector. Solves creative hesitation through drift and consistency audits.
+
+# Files loaded every time this skill runs
+always_load:
+  - frameworks/workflow-orchestration.md
+  - frameworks/drift-detection.md
+  - skills/brand-stewardship/guardrail-skill.md
+
+# Context files
+context:
+  core:
+    - context/core/identity.md
+    - context/core/voice.md
+  extended:
+    - context/extended/narrative-archs.md
+
+# Reference files
+references:
+  - frameworks/messaging.md
+  - frameworks/stakeholder-communication.md

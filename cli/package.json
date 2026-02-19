@@ -1,0 +1,23 @@
+{
+    "name": "mybrandmentor",
+    "version": "1.0.0",
+    "description": "CLI for MyBrandMentor - AI Product Manager Assistant",
+    "main": "dist/index.js",
+    "bin": {
+        "mbm": "./dist/index.js"
+    },
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch",
+        "start": "node dist/index.js"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "commander": "^12.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "typescript": "^5.4.0"
+    }
+}

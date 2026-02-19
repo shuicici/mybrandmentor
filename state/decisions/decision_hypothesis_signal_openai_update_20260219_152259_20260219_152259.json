@@ -1,0 +1,7 @@
+{
+  "timestamp": "20260219_152259",
+  "hypothesis_reference": "hypothesis_signal_openai_update_20260219_152259.json",
+  "decision": "YES",
+  "rationale": "Truth Gate PASSED. Tone lacks specific brand keywords.",
+  "grounding_status": "PASSED"
+}

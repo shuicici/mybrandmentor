@@ -1,0 +1,23 @@
+skill: product-marketing
+description: Positioning, messaging frameworks, launch briefs, competitive messaging, case studies, and audience segmentation for product decisions
+
+# Files loaded every time this skill runs
+always_load:
+  - frameworks/workflow-orchestration.md
+  - skills/product-marketing/product-marketing-skill.md
+
+# Context files — replace {client} with the actual client folder name
+context:
+  core:
+    - context/{client}/core/identity.md
+    - context/{client}/core/voice.md
+  extended:
+    - context/{client}/extended/icp.md
+    - context/{client}/extended/competitive.md
+    - context/{client}/extended/proof-points.md
+
+# Reference files — load when the task needs detailed guidance
+references:
+  - skills/product-marketing/references/product-messaging-playbooks.md
+  - skills/product-marketing/references/positioning-strategy.md
+  - skills/product-marketing/references/content-strategy.md

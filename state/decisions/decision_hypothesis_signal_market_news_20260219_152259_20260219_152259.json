@@ -1,0 +1,7 @@
+{
+  "timestamp": "20260219_152259",
+  "hypothesis_reference": "hypothesis_signal_market_news_20260219_152259.json",
+  "decision": "YES",
+  "rationale": "Truth Gate PASSED. Matches core differentiator: Speed & Ease of Use.",
+  "grounding_status": "PASSED"
+}
