@@ -1,27 +1,27 @@
 # Contributing to MyBrandMentor
 
-Thanks for your interest in contributing.
+We welcome contributions to the MyBrandMentor ecosystem. Whether you are improving the MAS core, adding new skills, or refining the CLI, your help is appreciated.
 
-## How to contribute
+## How to Contribute
 
-1. **Open an issue first.** Describe what you want to change and why. This lets us discuss the approach before you write code.
-2. **Fork the repo and create a branch** from `main`.
-3. **Make your changes.** Keep them focused — one issue per PR.
-4. **Link the issue** in your pull request description.
-5. **Submit the PR.** We'll review and get back to you.
+1.  **Open an Issue**: Always start by discussing major changes in an issue.
+2.  **Fork & Branch**: Create a feature branch from `main`.
+3.  **Atomic PRs**: Keep pull requests focused on a single logical change.
+4.  **Verification**: Ensure your changes are verified (e.g., Python tests for agents, TS tests for CLI).
 
-## What we're looking for
+## Focus Areas
 
-- Bug fixes in the CLI
-- Improvements to existing skills and frameworks
-- Documentation fixes
+- **MAS Core (Python)**: Improving the logic of Scout, Operator, Steward, or Reporter agents in the `agents/` directory.
+- **CLI Development (TypeScript)**: Enhancing the developer experience in the `cli/` directory.
+- **Skills & Frameworks**: Adding new brand stewardship capabilities to `skills/` or refining `frameworks/`.
+- **Documentation**: Fixing typos or improving the clarity of the MAS architecture.
 
-## What to avoid
+## Guidelines
 
-- Don't submit large refactors without discussing first
-- Don't add dependencies unless absolutely necessary
-- Don't modify context template files — those are user-facing
+- **No Big Bang PRs**: Avoid massive refactors without prior approval.
+- **Maintain Branding**: All user-facing strings should respect the MyBrandMentor voice.
+- **Context Integrity**: Do not modify core context templates in `init-prompts.yaml` unless part of a versioned schema update.
 
-## Questions?
+## Support
 
-Open an issue or email contact@mybrandmentor.ai.
+Technical questions can be raised via GitHub Issues or directed to developers@mybrandmentor.ai.
